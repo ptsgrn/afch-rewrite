@@ -1,43 +1,36 @@
 {
-	"name": "afch-helper",
-	"version": "0.9.3",
-	"description": "A localized version tool for reviewing Articles for Creation submissions on the Thai Wikipedia.",
-	"homepage": "https://github.com/ptsgrn/afch-rewrite",
-	"bugs": {
-		"url": "https://github.com/ptsgrn/afch-rewrite/issues"
-	},
-	"license": "GPL-3.0",
-	"repository": {
-		"type": "git",
-		"url": "https://github.com/ptsgrn/afch-rewrite.git"
-	},
-	"scripts": {
-		"test": "grunt test",
-		"lint": "grunt lint"
-	},
-	"dependencies": {
-		"hogan.js": "^3.0.2"
-	},
-	"devDependencies": {
-		"eslint": "^8.57.0",
-		"eslint-config-wikimedia": "^0.28.2",
-		"grunt": "^1.4.1",
-		"grunt-autoprefixer": "^3.0.4",
-		"grunt-contrib-clean": "^2.0.0",
-		"grunt-contrib-concat": "^1.0.1",
-		"grunt-contrib-copy": "^1.0.0",
-		"grunt-contrib-cssmin": "^4.0.0",
-		"grunt-contrib-less": "^3.0.0",
-		"grunt-eslint": "^24.3.0",
-		"grunt-exec": "^3.0.0",
-		"jest-cli": "^27.0.6",
-		"jquery": "^3.6.0"
-	},
-	"jest": {
-		"testEnvironment": "jsdom",
-		"testMatch": [
-			"**/tests/**/test-*.[jt]s?(x)",
-			"**/?(*.)+(spec|test).[jt]s?(x)"
-		]
-	}
+  "name": "afch-helper",
+  "version": "0.9.3",
+  "description": "A localized version tool for reviewing Articles for Creation submissions on the Thai Wikipedia.",
+  "homepage": "https://github.com/ptsgrn/afch-rewrite",
+  "bugs": {
+    "url": "https://github.com/ptsgrn/afch-rewrite/issues"
+  },
+  "license": "GPL-3.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ptsgrn/afch-rewrite.git"
+  },
+  "scripts": {
+    "test": "jest --verbose",
+    "lint": "eslint src tests Gruntfile.js --max-warnings=0",
+    "deploy": "node scripts/deploy.js",
+    "start": "node scripts/server.js"
+  },
+  "dependencies": {
+    "hogan.js": "^3.0.2"
+  },
+  "devDependencies": {
+    "commander": "^14.0.0",
+    "eslint-config-wikimedia": "^0.32.3",
+    "grunt": "^1.4.1",
+    "grunt-contrib-clean": "^2.0.0",
+    "grunt-contrib-copy": "^1.0.0",
+    "grunt-contrib-less": "^3.0.0",
+    "jest": "^27.5.1",
+    "jquery": "^3.6.0",
+    "mock-mediawiki": "^1.5.1",
+    "mwn": "^3.0.1",
+    "simple-git": "^3.28.0"
+  }
 }

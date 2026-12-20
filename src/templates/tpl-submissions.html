@@ -218,54 +218,66 @@
 			<select id="declineReason" class="afch-input text-left" multiple="multiple">
 				<option value=""></option>
 				<optgroup label="ความโดดเด่น">
-					<option value="neo">neo - ฉบับร่างเป็นคำใหม่ที่ไม่เข้าเงื่อนไขความโดดเด่น</option>
-					<option value="web">web - ฉบับร่างเกี่ยวกับเนื้อหาบนเว็บที่ไม่เช้าเงื่อนไขความโดดเด่น</option>
-					<option value="prof">prof - ฉบับร่างเกี่ยวกับศาสตราจารย์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="astro">astro - ฉบับร่างเกี่ยวกับวัตถุทางดาราศาสตร์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
 					<option value="athlete">athlete - ฉบับร่างเกี่ยวกับนักกีฬาที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
-					<option value="music">music - ฉบับร่างเกี่ยวกับดนตรีที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
-					<option value="film">film - ฉบับร่างเกี่ยวกับภาพยนตร์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
-					<option value="book">book - ฉบับร่างเกี่ยวกับหนังสือที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
-					<option value="event">event - ฉบับร่างเกี่ยวกับเหตุการณ์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
-					<option value="corp">corp - ฉบับร่างเกี่ยวกับบริษัทและองค์กรที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
 					<option value="bio">bio - ฉบับร่างเกี่ยวกับบุคคลที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="book">book - ฉบับร่างเกี่ยวกับหนังสือที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="corp">corp - ฉบับร่างเกี่ยวกับบริษัทและองค์กรที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="creative">creative - ฉบับร่างเกี่ยวกับนักเขียนหรือผู้ทำงานสร้างสรรค์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="event">event - ฉบับร่างเกี่ยวกับเหตุการณ์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="film">film - ฉบับร่างเกี่ยวกับภาพยนตร์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="geo">geo - ฉบับร่างเกี่ยวกับลักษณะทางภูมิศาสตร์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="list">list - ฉบับร่างเป็นรายชื่อที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="music">music - ฉบับร่างเกี่ยวกับดนตรีที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="neo">neo - ฉบับร่างเป็นคำใหม่ที่ไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="number">number - ฉบับร่างเกี่ยวกับตัวเลขที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="prof">prof - ฉบับร่างเกี่ยวกับศาสตราจารย์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="school">school - ฉบับร่างเกี่ยวกับโรงเรียนที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="species">species - ฉบับร่างเกี่ยวกับสปีชีส์ที่ยังไม่เข้าเงื่อนไขความโดดเด่น</option>
+					<option value="web">web - ฉบับร่างเกี่ยวกับเนื้อหาบนเว็บที่ไม่เช้าเงื่อนไขความโดดเด่น</option>
 					<option value="nn">nn - ฉบับร่างเกี่ยวกับหัวข้อที่ยังไม่เข้าเงื่อนไขความโดดเด่น (จะอธิบายเพิ่มเติมภายหลัง)</option>
+				</optgroup>
+				<optgroup label="การพิสูจน์ยืนยันได้">
+					<option value="ns">nosource - ฉบับร่างไม่มีแหล่งที่มาหรือการอ้างอิงในบรรทัด</option>
+					<option value="v">v - มีการอ้างอิงไม่ถูกต้อง</option>
+					<option value="ilc">ilc - ฉบับร่างที่เป็น BLP แต่ไม่มีการอ้างอิงในบรรทัดที่เหมาะสมเพียงพอ</option>
+					<option value="med">med - ฉบับร่างมีข้อความอ้างทางการแพทย์หรือสุขภาพที่มีแหล่งที่มาไม่เพียงพอ</option>
 				</optgroup>
 				<optgroup label="การส่งที่ไม่ถูกต้อง">
 					<option value="blank">blank - ฉบับร่างเปล่า</option>
 					<option value="cat">cat - ฉบับร่างเป็นหน้าหมวดหมู่</option>
 					<option value="lang">lang - ฉบับร่างไม่ใช่ภาษาไทย</option>
-					<option value="test">test - ฉบับร่างที่ดูเหมือนเป็นการทดลองแก้ไข</option>
 					<option value="redirect">redirect - ฉบับร่างเป็นการเปลี่ยนทาง</option>
-				</optgroup>
-				<optgroup label="บุคคลที่ยังมีชีวิตอยู่ &amp; การก่อกวน">
-					<option value="van">van - ฉบับร่างนี้เป็นการก่อกวน มีการโจมตีในด้านลบโดยไม่มีแหล่งอ้างอิงในบทความ BLP หรือหน้าที่สร้างเพื่อโจมตีอย่างเดียว</option>
-					<option value="ilc">ilc - ฉบับร่างที่เป็น BLP แต่ไม่มีการอ้างอิงในบรรทัดที่เหมาะสมเพียงพอ</option>
-					<option value="blp">blp - ฉบับร่าง BLP ที่ไม่มีอ้างอิง และอาจเป็นการหมิ่นประมาท</option>
+					<option value="test">test - ฉบับร่างที่ดูเหมือนเป็นการทดลองแก้ไข</option>
 				</optgroup>
 				<optgroup label="เกี่ยวกับเนื้อหาของฉบับร่าง">
+					<option value="ai">ai - ฉบับร่างดูเหมือนเป็นผลลัพธ์จากแบบจำลองภาษาขนาดใหญ่</option>
+					<option value="blp">blp - ฉบับร่าง BLP ที่ไม่มีอ้างอิง และอาจเป็นการหมิ่นประมาท</option>
 					<option value="cv">cv - มีการละเมิดลิขสิทธิ์</option>
-					<option value="v">v - มีการอ้างอิงไม่ถูกต้อง</option>
-					<option value="not">not - ไม่เข้าเงื่อนไข [[วิกิพีเดีย:อะไรที่ไม่ใช่วิกิพีเดีย]]</option>
-					<option value="news">news - ฉบับร่างเป็นข่าวของเหตุการณ์หนึ่ง ๆ</option>
+					<option value="context">context - ฉบับร่างให้บริบทไม่เพียงพอ</option>
 					<option value="dict">dict - ฉบับร่างนี้เป็นเหมือนพจนานุกรม</option>
-					<option value="plot">plot - ฉบับร่างประกอบไปด้วยเรื่องย่อเพียงอย่างเดียว</option>
+					<option value="ecr">ecr - ฉบับร่างเป็นหัวข้อที่มีข้อโต้แย้งซึ่งมีการจำกัดการแก้ไข</option>
 					<option value="joke">joke - ฉบับร่างนี้เป็นเรื่องขำขันหรือการหลอกลวง</option>
+					<option value="news">news - ฉบับร่างเป็นข่าวของเหตุการณ์หนึ่ง ๆ</option>
+					<option value="not">not - ไม่เข้าเงื่อนไข [[วิกิพีเดีย:อะไรที่ไม่ใช่วิกิพีเดีย]]</option>
+					<option value="plot">plot - ฉบับร่างประกอบไปด้วยเรื่องย่อเพียงอย่างเดียว</option>
 					<option value="translation">translation - ฉบับร่างนี้มีข้อผิดพลาดในการแปลหรือเหมือนใช้เครื่องแปลภาษา</option>
+					<option value="van">van - ฉบับร่างนี้เป็นการก่อกวน มีการโจมตีในด้านลบโดยไม่มีแหล่งอ้างอิงในบทความ BLP หรือหน้าที่สร้างเพื่อโจมตีอย่างเดียว</option>
 				</optgroup>
 				<optgroup label="ปัญหาในเนื้อความ">
+					<option value="adv">adv - ฉบับร่างเป็นเหมือนการโฆษณา</option>
 					<option value="essay">essay - อ่านแล้วเหมือนเรียงความ</option>
 					<option value="npov">npov - ฉบับร่างไม่ได้เขียนเป็นภาษาทางการ เป็นกลาง หรืออ่านเป็นสารานุกรมมากพอ</option>
-					<option value="adv">adv - ฉบับร่างเป็นเหมือนการโฆษณา</option>
+					<option value="resume">resume - ฉบับร่างอ่านแล้วเหมือนประวัติย่อสำหรับสมัครงาน</option>
 				</optgroup>
 				<optgroup label="ซ้ำกับบทความ">
 					<option value="exists">exists - ฉบับร่างซ้ำซ้อนกับบทความที่มีอยู่แล้ว</option>
+					<option value="mergeto">mergeto - ฉบับร่างควรถูกรวมเข้ากับบทความอื่น</option>
 					<option value="dup">dup - ฉบับร่างซ้ำซ้อนกับฉบับร่างอื่นอีกที</option>
 				</optgroup>
 				<optgroup label="อื่น ๆ">
 					<option value="afd">afd - หน้าปลายทางถูกล็อกสร้าง</option>
 					<option value="reason">custom - ใส่เหตุผลที่ปัดตกด้านล่าง</option>
-					<option value="context">context - ฉบับร่างให้บริบทไม่เพียงพอ</option>
-					<option value="mergeto">mergeto - ฉบับร่างควรถูกรวมเข้ากับบทความอื่น</option>
 				</optgroup>
 			</select>
 
@@ -279,6 +291,8 @@
 			<select id="rejectReason" class="afch-input text-left" multiple="multiple">
 				<option value=""></option>
 				<option value="n">n - หัวเรื่องไม่โดดเด่นเพียงพอ</option>
+				<option value="j">j - หัวเรื่องเป็นเรื่องขำขันหรือการหลอกลวง</option>
+				<option value="blp">blp - หัวเรื่องเป็นหน้าที่สร้างขึ้นเพื่อโจมตี</option>
 				<option value="e">e - หัวเรื่องไม่ตรงกับวัตถุประสงค์ของวิกิพีเดีย</option>
 			</select>
 		</div>
@@ -322,16 +336,23 @@
 			<div id="rejectInputPreview"></div>
 		</div>
 
-		<div id="notifyWrapper" class="hidden">
+		<div id="declineNotifyWrapper" class="hidden">
 			<div class="afch-option">
-				<input type="checkbox" id="notifyUser" class="afch-input" checked/>
-				<label for="notifyUser" class="afch-label">แจ้งผู้ส่ง</label>
+				<input type="checkbox" id="declineNotifyUser" class="afch-input" checked/>
+				<label for="declineNotifyUser" class="afch-label">แจ้งผู้ส่ง</label>
 			</div>
 			<!-- Thai wikipedia didn't have a Teahouse -->
-			<!-- <div class="afch-option">
+			<!-- <div id="inviteToTeahouseWrapper" class="afch-option">
 				<input type="checkbox" id="inviteToTeahouse" class="afch-input" checked/>
 				<label for="inviteToTeahouse" class="afch-label">Invite submitter to Teahouse <small>(if they haven't been invited yet)</small></label>
 			</div> -->
+		</div>
+
+		<div id="rejectNotifyWrapper" class="hidden">
+			<div class="afch-option">
+				<input type="checkbox" id="rejectNotifyUser" class="afch-input" checked/>
+				<label for="rejectNotifyUser" class="afch-label">แจ้งผู้ส่ง</label>
+			</div>
 		</div>
 
 		<div id="afchEditConflict"></div>

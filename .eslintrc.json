@@ -1,6 +1,6 @@
 {
 	"extends": [
-		"wikimedia/client/es6",
+		"wikimedia/client",
 		"wikimedia/jquery",
 		"wikimedia/mediawiki"
 	],
@@ -20,42 +20,45 @@
 		{
 			"files": [
 				"tests/*"
-			],
-			"parserOptions": {
-				"ecmaVersion": 6
-			}
+			]
 		}
 	],
 	"rules": {
+		// default rules we don't like
 		"camelcase": "off",
-		"eqeqeq": "warn",
-		"es-x/no-array-prototype-includes": "warn",
-		"es-x/no-object-values": "warn",
-		"es-x/no-regexp-s-flag": "warn",
 		"max-len": "off",
 		"no-console": "off",
-		"no-global-assign": "warn",
-		"no-implicit-globals": "warn",
-		"no-jquery/no-animate": "warn",
 		"no-jquery/no-class-state": "off",
-		"no-jquery/no-each-util": "warn",
 		"no-jquery/no-extend": "off",
 		"no-jquery/no-global-selector": "off",
-		"no-jquery/no-grep": "warn",
-		"no-jquery/no-in-array": "warn",
-		"no-jquery/no-map-util": "warn",
-		"no-jquery/no-sizzle": "warn",
-		"no-jquery/no-slide": "warn",
-		"no-jquery/no-trim": "warn",
-		"no-jquery/variable-pattern": "warn",
-		"no-new": "warn",
 		"no-prototype-builtins": "off",
 		"no-shadow": "off",
-		"no-undef": "warn",
 		"no-underscore-dangle": "off",
-		"prefer-const": "warn",
 		"security/detect-non-literal-regexp": "off",
 		"security/detect-unsafe-regex": "off",
-		"unicorn/prefer-string-slice": "off"
+		"unicorn/prefer-string-slice": "off",
+
+		// non-default rules we do like
+		"no-nested-ternary": "error",
+		
+		// rules we should probably fix someday
+		"eqeqeq": "off",
+		"es-x/no-regexp-s-flag": "off",
+		"mediawiki/no-storage": "off",
+		"no-global-assign": "off",
+		"no-implicit-globals": "off",
+		"no-jquery/no-animate": "off",
+		"no-jquery/no-done-fail": "off",
+		"no-jquery/no-each-util": "off",
+		"no-jquery/no-grep": "off",
+		"no-jquery/no-in-array": "off",
+		"no-jquery/no-map-util": "off",
+		"no-jquery/no-sizzle": "off",
+		"no-jquery/no-slide": "off",
+		"no-jquery/no-support": "off",
+		"no-jquery/no-trim": "off",
+		"no-undef": "off",
+		"prefer-const": "off",
+		"unicorn/prefer-includes": "off"
 	}
 }
