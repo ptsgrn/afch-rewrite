@@ -96,7 +96,7 @@ function resolveApiUrl(site) {
     const branch = (await git.branch()).current;
     const sha1 = (await git.revparse(['HEAD']));
     const hostname = new URL(apiUrl).hostname;
-    const isMainGadget = (hostname === 'en.wikipedia.org') && (conf.base === 'MediaWiki:Gadget-');
+    const isMainGadget = (hostname === 'th.wikipedia.org') && (conf.base === 'MediaWiki:Gadget-');
 
     console.log(`Deploying to ${hostname} with base ${conf.base} ...`);
 
