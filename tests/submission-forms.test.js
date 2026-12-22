@@ -242,6 +242,17 @@ describe( 'AFCH.SubmissionForms', () => {
 			expect( texts( '#newWikiProjects_chosen .selected li' ) ).toEqual( [ 'apple', 'banana', 'Zebra' ] );
 		} );
 
+		it( 'shows Thai banners already on the talk page, except the AfC banner', async () => {
+			AFCH.Page = function () {
+				this.getTemplates = () => $.Deferred().resolve( [
+					{ target: 'บทความฟุตบอล' }, { target: 'บทความจากว่าที่บทความ' }
+				] );
+			};
+			await showAcceptOptions();
+			expect( texts( '#newWikiProjects option' ) ).toEqual( [ 'banana', 'Zebra', 'ฟุตบอล' ] );
+			expect( texts( '#newWikiProjects_chosen .selected li' ) ).toEqual( [ 'ฟุตบอล' ] );
+		} );
+
 		it.each( [ '_chosen', '_chzn' ] )( 'sorts manually added WikiProjects with %s container', async ( suffix ) => {
 			wikiProjectSuffix = suffix;
 			await showAcceptOptions();

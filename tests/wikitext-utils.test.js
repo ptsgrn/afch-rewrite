@@ -177,6 +177,19 @@ ${ expectedBanners }
 }}` );
 	} );
 
+	it( 'moves selected non-English banners into the shell without duplicating them', () => {
+		const wikicode = `{{บทความแอฟริกา}}
+{{บทความฟุตบอล}}`;
+		const output = AFCH.addTalkPageBanners(
+			wikicode, '', 123, false, [ 'บทความฟุตบอล', 'บทความแอฟริกา' ], 'unknown', '', []
+		);
+		expect( output ).toBe( `{{WikiProject banner shell |1=
+{{subst:WPAFC/article|class= |oldid=123}}
+{{บทความแอฟริกา}}
+{{บทความฟุตบอล}}
+}}` );
+	} );
+
 	it( 'preserves unrecognized templates inside the consolidated shell', () => {
 		const wikicode = `{{WikiProject banner shell|1=
 {{WikiProject Chemicals}}

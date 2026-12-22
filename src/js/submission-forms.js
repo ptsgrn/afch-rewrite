@@ -156,11 +156,14 @@
 						wikiProjectMap[ lowercaseName ].alreadyOnPage = true;
 					} else if ( lowercaseName === 'wikiproject biography' ) {
 						alreadyHasWPBio = true;
-					} else if ( /^wikiproject\s+/i.test( name ) &&
-						!/^wikiproject\s+(?:banners?(?:\s*(?:shell|holder)(?:\/test1)?)?|cooperation shell|shell)$/i.test( name ) ) {
+					} else if ( ( /^wikiproject\s+/i.test( name ) &&
+						!/^wikiproject\s+(?:banners?(?:\s*(?:shell|holder)(?:\/test1)?)?|cooperation shell|shell)$/i.test( name ) ) ||
+						// THWIKI - Thai WikiProject banners are named "บทความ..." (e.g. {{บทความฟุตบอล}}),
+						// except the AfC banner {{บทความจากว่าที่บทความ}}
+						( /^บทความ/.test( name ) && name !== 'บทความจากว่าที่บทความ' ) ) {
 						// In the "Add WikiProjects" box, show WikiProjects on the talk page, even if they aren't present in the master list of suggested WikiProjects at Wikipedia:WikiProject_Articles_for_creation/WikiProject_templates.json
 						wikiProjectMap[ lowercaseName ] = {
-							displayName: name.replace( /^wikiproject\s+/i, '' ),
+							displayName: name.replace( /^(?:wikiproject\s+|บทความ)/i, '' ),
 							templateName: name,
 							alreadyOnPage: true
 						};

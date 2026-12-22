@@ -105,7 +105,8 @@
 			const name = range.name.replace( /^(?:subst|safesubst)\s*:\s*(?:template\s*:\s*)?/, '' );
 			const isShell = bannerShellNames.includes( name );
 			const isAfc = name === 'wpafc/article';
-			const isBanner = /^(?:wikiproject (?!banner)|football$|oka$)/i.test( name );
+			// THWIKI - Thai WikiProject banners are named "บทความ..." (e.g. {{บทความฟุตบอล}})
+			const isBanner = /^(?:wikiproject (?!banner)|football$|oka$|บทความ)/i.test( name );
 			if ( !isShell && !isAfc && ( onlyShells || !isBanner || nested ) ) {
 				return;
 			}
